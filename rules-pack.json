@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "version": "2026.11.27",
+  "version": "2026.12.07",
   "notes": [
-    "The tables built into Mythoscenarium 0.4.141.",
-    "Stage pose words name the body and arms only, never the hand's shape, pointing excepted."
+    "The tables built into Mythoscenarium 0.4.143.",
+    "Anima pictures no longer use score tags: its makers say the Aesthetic build already looks its best without them, and that they push it toward a sameish look."
   ],
   "textPresets": [
     {
@@ -749,8 +749,8 @@
       "width": 1216,
       "height": 832,
       "hints": {
-        "promptPrefix": "masterpiece, best quality, score_7, safe",
-        "negativePrefix": "worst quality, low quality, score_1, score_2, score_3, artist name, blurry, jpeg artifacts, chromatic aberration",
+        "promptPrefix": "masterpiece, best quality, safe",
+        "negativePrefix": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
         "cfg": 4,
         "sampler": "er_sde",
         "scheduler": "simple",
