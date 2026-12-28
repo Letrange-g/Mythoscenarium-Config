@@ -1,9 +1,10 @@
 {
   "format": 1,
-  "version": "2026.12.07",
+  "version": "2026.12.28",
   "notes": [
     "The tables built into Mythoscenarium 0.4.143.",
-    "Anima pictures no longer use score tags: its makers say the Aesthetic build already looks its best without them, and that they push it toward a sameish look."
+    "Anima pictures no longer use score tags: its makers say the Aesthetic build already looks its best without them, and that they push it toward a sameish look.",
+    "Kromoss: its maker replaced the download with version 3 on 26 December, under the same file name and size. New downloads get it by themselves. If you already have Kromoss, the app keeps your older version until you delete its model file and download it again."
   ],
   "textPresets": [
     {
@@ -257,7 +258,7 @@
     {
       "id": "kromoss",
       "name": "Kromoss",
-      "description": "MOSS-Image retrained on 704,000 pictures by lodestones (who made Chroma), Apache licence: same detail and long-description reading as MOSS, with fewer limits on what it draws. No portrait reference.",
+      "description": "MOSS-Image retrained by lodestones (who made Chroma), Apache licence: same detail and long-description reading as MOSS, with fewer limits on what it draws. Its download became version 3 on 2026-12-26, a longer training than before; not yet tried here. No portrait reference.",
       "kind": "moss",
       "references": false,
       "nsfw": true,
